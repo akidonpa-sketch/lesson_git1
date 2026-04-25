@@ -2,3 +2,4 @@ test
 情報追加①
 ・git add
 ・git commit
+・git status
