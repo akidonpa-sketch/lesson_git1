@@ -2,4 +2,5 @@ test
 情報追加①
 ・git add
 ・git commit
-・git status
+・git status　変更点確認用
+・git diff なにを変更したのか
